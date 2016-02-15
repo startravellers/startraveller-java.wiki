@@ -5,6 +5,6 @@ This subclass is intended to describe any choice which requires that a player di
 ### SingleChoice
 This subclass is intended for choices in which the player must choose exactly one option from a known (small) list.  The prototypical example is `species': a player is often given a fixed list of playable races, from which they choose one.
 ### MultipleChoice
-This class is  intended for choices in which players must select a fixed number of things from a fixed (small) list.  Repeats are enabled within the choice object, it is the responsibility of the associated Validator to determine whether the character was allowed to repeat a choice.
+This class is  intended for choices in which players must select a fixed number of things from a fixed (small) list.  Repeats are enabled within the choice object, it is the responsibility of the associated Validator to determine whether the character was allowed to repeat a choice.  The prototypcial example within Star Traveler is class selection: a player must choose three classes from a fixed list for their character.
 ### Declaration
 This subclass is intended for choices in which the player simply declares their choice.  The prototypical example being a character's name.  This class could also be a substitute for SingleChoice for choosing a species.
